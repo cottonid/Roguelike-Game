@@ -1,0 +1,4 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/QuitButton.png","/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/bin/DesktopGL/QuitButton.xnb","TextureProcessor","Texture2DContent",255,4181,0.000521
+"/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/SettingsButton.png","/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/bin/DesktopGL/SettingsButton.xnb","TextureProcessor","Texture2DContent",289,4181,0.000745
+"/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/StartButton.png","/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/bin/DesktopGL/StartButton.xnb","TextureProcessor","Texture2DContent",275,4181,0.321694

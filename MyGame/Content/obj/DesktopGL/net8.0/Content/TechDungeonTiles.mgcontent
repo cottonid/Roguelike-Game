@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/TechDungeonTiles.png</SourceFile>
+  <SourceTime>2021-09-20T17:21:02+01:00</SourceTime>
+  <DestFile>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/bin/DesktopGL/Content/TechDungeonTiles.xnb</DestFile>
+  <DestTime>2025-02-05T10:17:31.8168914+00:00</DestTime>
+  <Importer>TextureImporter</Importer>
+  <ImporterTime>2022-07-26T12:44:56+01:00</ImporterTime>
+  <Processor>TextureProcessor</Processor>
+  <ProcessorTime>2022-07-26T12:44:56+01:00</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

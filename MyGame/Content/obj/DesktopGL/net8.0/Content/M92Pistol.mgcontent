@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/M92Pistol.png</SourceFile>
+  <SourceTime>2021-12-07T12:06:56+00:00</SourceTime>
+  <DestFile>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/bin/DesktopGL/Content/M92Pistol.xnb</DestFile>
+  <DestTime>2024-10-04T09:27:30.814859+01:00</DestTime>
+  <Importer>TextureImporter</Importer>
+  <ImporterTime>2022-07-26T12:44:56+01:00</ImporterTime>
+  <Processor>TextureProcessor</Processor>
+  <ProcessorTime>2022-07-26T12:44:56+01:00</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

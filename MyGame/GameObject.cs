@@ -1,0 +1,47 @@
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using Microsoft.Xna.Framework.Input;
+using System;
+using System.Collections.Generic;
+
+
+namespace MyGame
+{
+    public abstract class GameObject
+    {
+        public Vector2 Position;
+        public Vector2 Direction;
+        public float Scale = 1;
+        public float Rotation = 0;
+
+        protected readonly Texture2D _texture2D;
+        protected Color[] ColorData;
+
+        public GameObject(Texture2D texture)
+        {
+            _texture2D = texture;
+            ColorData = new Color[_texture2D.Width * _texture2D.Height];
+            _texture2D.GetData(ColorData);
+        }
+
+        // Properties that all game objects will inherit from
+        public virtual Rectangle Source => new Rectangle(0, 0, Texture.Width, Texture.Height);
+        public abstract Rectangle Bounds { get; }
+        public abstract Vector2 Origin { get; }
+        public abstract Texture2D Texture { get; }
+        public bool Enabled { get; set; }
+        public bool Visible { get; set; }
+
+        public abstract void Update(GameTime gameTime);
+        public abstract void Draw(SpriteBatch batch);
+
+        public Matrix Transformation => Matrix.CreateScale(Scale) * Matrix.CreateRotationZ(Rotation);
+
+        public bool BoundingBoxCollide(GameObject sprite)
+        {
+            return Bounds.Intersects(sprite.Bounds);
+        }
+        
+
+    }
+}

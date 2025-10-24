@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Heart.png</SourceFile>
+  <SourceTime>2024-08-02T17:10:54.1890827+01:00</SourceTime>
+  <DestFile>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/bin/DesktopGL/Content/Heart.xnb</DestFile>
+  <DestTime>2024-08-02T17:26:42.920941+01:00</DestTime>
+  <Importer>TextureImporter</Importer>
+  <ImporterTime>2022-07-26T12:44:56+01:00</ImporterTime>
+  <Processor>TextureProcessor</Processor>
+  <ProcessorTime>2022-07-26T12:44:56+01:00</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

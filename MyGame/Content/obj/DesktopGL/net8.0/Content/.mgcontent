@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/StartButton.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/ControlsButton.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/QuitButton.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/QuitToMenuButton.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/ControlsScreenButtons.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Background.jpg</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/CustomCursor.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/MenuFont.spritefont</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/PlayerIdle.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/PlayerRun.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/SlimeIdle.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/SlimeRun.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/GoblinIdle.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/GoblinRun.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Tiles.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/DungeonTiles.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Sword.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Bullet.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Revolver.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/M92Pistol.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/LugerPistol.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/AK47Rifle.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/M15Rifle.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/MP5SMG.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/M24Sniper.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Shotgun.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/SlashEffect.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Heart.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Chest.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/ChestOpen.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/Apple.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/FlyingCreature.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/FairyDungeonTiles.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/BossIdle.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/BossRun.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/BossAttack.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/BossDeath.png</File>
+    <File>/Users/quangvu/Documents/NEA/MyGame/MyGame/Content/GreenOrb.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
